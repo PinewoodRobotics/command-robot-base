@@ -19,6 +19,6 @@ pytest
 robotpy-cscore
 scipy
 zeroconf
-thrift
+thrift>=0.24.0,<0.26
 opencv-python
 requests
